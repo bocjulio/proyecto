@@ -1,0 +1,379 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url(fondo.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+}
+
+/* ===== ENCABEZADO ===== */
+.encabezado {
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+/* ===== GRUPO IZQUIERDO ===== */
+.izquierda {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    opacity: 0;
+    transform: translateX(-20px);
+    animation: aparecerIzq 0.8s ease forwards;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+}
+
+.titulo {
+    margin: 0;
+}
+
+/* ===== NAVEGACIÓN ===== */
+nav {
+    display: flex;
+    gap: 10px;
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: aparecer 0.8s ease forwards;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border-radius: 5px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: scale(1.05);
+}
+
+.icono {
+    width: 20px;
+    height: 20px;
+}
+
+/* ===== CONTENIDO ===== */
+.contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin-top: 40px;
+    padding: 0 20px;
+}
+
+/* ===== TARJETAS ===== */
+.card1,
+.card2,
+.card3 {
+    width: 95%;
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    transition: transform 0.3s;
+}
+
+.card1:hover,
+.card2:hover,
+.card3:hover {
+    transform: scale(1.03);
+}
+
+/* ===== CARD ESCRIBIR ===== */
+.card-escribir {
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+/* ===== SLIDER ===== */
+.slider {
+    width: 90%;
+    max-width: 600px;
+    margin: 40px auto;
+    overflow: hidden;
+    position: relative;
+    border-radius: 15px;
+}
+
+.slides {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.slides img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.btn-slide {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 25px;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* ===== REDES SOCIALES ===== */
+.redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    margin: 20px auto;
+}
+
+.qr {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.fb {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.icono-red:hover {
+    transform: scale(1.15);
+}
+
+/* ===== FORMULARIO DE REGISTRO ===== */
+.contenedor-registro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    padding: 2rem;
+}
+
+.contenedor-registro h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.formulario {
+    width: 100%;
+    max-width: 550px;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.formulario fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.formulario legend {
+    font-weight: 600;
+    padding: 0 0.5rem;
+    color: #555;
+}
+
+.formulario label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.25rem;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="tel"],
+.formulario input[type="password"],
+.formulario input[type="number"],
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 0.6rem 0.875rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+    outline: none;
+    border-color: #bdab92;
+}
+
+.btn-registrar {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #cbb597;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-registrar:hover {
+    background-color: #a59379;
+}
+
+/* ===== TEXTO BIENVENIDA ===== */
+.texto-bienvenida {
+    text-align: center;
+    font-size: 18px;
+    color: white;
+    max-width: 500px;
+    margin: 2rem auto 0.5rem auto;
+    line-height: 1.6;
+}
+
+.texto-bienvenida strong {
+    color: #c6a87d;
+}
+
+/* ===== ANIMACIONES ===== */
+@keyframes aparecer {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes aparecerIzq {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ===== RESPONSIVE: móvil ===== */
+@media (max-width: 768px) {
+
+    .encabezado {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .izquierda {
+        flex-direction: column;
+    }
+
+    .galeria-abajo {
+        grid-template-columns: 1fr;
+    }
+
+    .slides img {
+        height: 200px;
+    }
+}
+
+/* ===== RESPONSIVE: escritorio ===== */
+@media (min-width: 1024px) {
+
+    .encabezado {
+        padding: 15px 200px;
+    }
+}
+/* ===== CARD PARA ESCRIBIR ===== */
+.card-escribir{
+    width: 90%;
+    max-width: 500px;
+
+    margin: 20px auto;
+
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(5px);
+
+    padding: 20px;
+    border-radius: 20px;
+
+    text-align: center;
+    color: white;
+}
+
+/* textarea */
+.card-escribir textarea {
+    width: 100%;
+    height: 120px;
+    border-radius: 8px;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    resize: none;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Botón */
+.btn-enviar {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #cbb597;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #a59379;
+}
